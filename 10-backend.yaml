@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: akshaymandalik/yfc-backend:7d2d08ce1b9f9d58603f755760e91c90d8145c40
+          image: akshaymandalik/yfc-backend:495ceacb77d7eb4b76e6f7ca2182bcf10e82990f
           imagePullPolicy: IfNotPresent
           ports: 
             - containerPort: 5001
