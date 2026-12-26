@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
           - name: frontend
-            image: akshaymandalik/yfc-frontend:76121144cdbace83f3e63c9b24f62bd13aea29ad
+            image: akshaymandalik/yfc-frontend:39a255d2d0d4ae15b80886b2a67d8c709e8289d5
             imagePullPolicy: IfNotPresent
             ports: 
               - containerPort: 80
